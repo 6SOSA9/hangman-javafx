@@ -1,0 +1,6 @@
+palabra
+computador
+teclado
+programa
+java
+ventana
