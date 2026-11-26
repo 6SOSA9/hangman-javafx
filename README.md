@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # hangman-javafx
 ## Contrato de clases (paquete base: hangman)
 
@@ -21,3 +22,6 @@ class RepositorioArchivos {
     void agregarRegistro(String nombre, String palabra, String resultado, int errores) throws IOException;
     List<String> leerHistorial() throws IOException;
 }
+=======
+# hangman-javafx
+>>>>>>> 7596ebd90a2686dae2f55874e6dba3b582fe1df5
