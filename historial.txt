@@ -1,0 +1,3 @@
+laura,palabra,Derrota,6
+laura,ventana,Derrota,6
+laura,java,Derrota,6

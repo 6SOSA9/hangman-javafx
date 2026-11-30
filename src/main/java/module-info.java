@@ -8,4 +8,5 @@ module hangman {
     exports hangman;
     exports hangman.model;
     exports hangman.controller;
+    exports hangman.provisional;
 }
