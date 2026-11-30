@@ -1,27 +1,30 @@
-<<<<<<< HEAD
-# hangman-javafx
+# Hangman JavaFX
+
 ## Contrato de clases (paquete base: hangman)
 
-### hangman.model (yair)
-enum ResultadoJugada { ACIERTO, ERROR, REPETIDA, INVALIDA, PARTIDA_TERMINADA }
-enum EstadoJuego { EN_CURSO, VICTORIA, DERROTA }
-
-class Juego {
-    void iniciar(String palabra);
-    ResultadoJugada jugar(char c);
-    List<Character> getCasillas();
-    int getIntentosRestantes();
-    int getErrores();
-    EstadoJuego getEstado();
-    String getPalabra();
+### hangman.controller (interfaces, las define YAIR)
+interface VistaJuego {
+    void mostrarCasillas(List<Character> casillas);
+    void mostrarIntentos(int intentos);
+    void mostrarMensaje(String mensaje);
+    void mostrarHistorial(List<String> lineas);
 }
 
-### hangman.persistence (rodrigo)
-class RepositorioArchivos {
+interface Persistencia {
     String leerPalabraAleatoria() throws IOException;
     void agregarRegistro(String nombre, String palabra, String resultado, int errores) throws IOException;
     List<String> leerHistorial() throws IOException;
 }
-=======
-# hangman-javafx
->>>>>>> 7596ebd90a2686dae2f55874e6dba3b582fe1df5
+
+### hangman.persistence (RODRIGO)
+class RepositorioArchivos implements Persistencia
+
+### hangman.view (RODRIGO)
+La vista (FXML + clase) implementa VistaJuego.
+
+### hangman.model (YAIR)
+Juego, ResultadoJugada, EstadoJuego (ya listos).
+
+## Ramas
+- feature/modelo-controlador: YAIR
+- feature/archivos-vista: RODRIGO
