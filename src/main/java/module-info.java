@@ -4,6 +4,7 @@ module hangman {
 
     opens hangman to javafx.fxml;
     opens hangman.controller to javafx.fxml;
+    opens hangman.view to javafx.fxml;
 
     exports hangman;
     exports hangman.model;
