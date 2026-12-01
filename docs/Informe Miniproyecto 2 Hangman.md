@@ -1,8 +1,8 @@
 # Miniproyecto 2: Hangman en JavaFX
 
-**Informe del grupo (parte de yair moreno)**
+**Informe del grupo**
 
-Integrantes: Nombre: yair moreno, código: 2536905 · Rodrigo, código: \[código B\]
+Integrantes: yair moreno - 2536905 · Rodrigo, código: \[código B\]
 
 ## Enlaces
 
