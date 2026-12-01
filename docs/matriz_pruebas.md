@@ -14,7 +14,7 @@
 - JuegoPruebas: 9/9 [OK] (captura-logica)
 - ControllerPruebas: 14/14 [OK] (captura-controlador)
 
-## Filas de Persona B
+## Filas de RODRIGO
 | ID | Condiciones iniciales | Acción | Resultado esperado | Resultado observado | Evidencia |
 |----|-----------------------|--------|--------------------|---------------------|-----------|
 | B1 | palabras.txt con 6 palabras; historial.txt no existe | Ejecutar PruebaRepositorio | Lee una palabra de la lista y guarda 2 registros con formato nombre,palabra,resultado,errores | "Palabra elegida: computador", 2 líneas: Sara,palabra,Victoria,2 y Luis,java,Derrota,6 | 01_prueba_repositorio_primera_ejecucion_2_lineas.png |
