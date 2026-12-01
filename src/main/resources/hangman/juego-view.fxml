@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- los imports, igual que en java, son las cosas que voy a usar en la pantalla -->
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- la caja grande donde va todo, y aqui le digo cual es la clase de esta pantalla -->
+<VBox fx:id="raiz" spacing="12.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="hangman.view.VistaJuegoFX"
+      focusTraversable="true" onKeyTyped="#teclaPresionada">
+
+    <!-- espacio para que nada quede pegado al borde de la ventana -->
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- arriba: donde el jugador pone el nombre y arranca la partida -->
+    <Label text="Nombre del jugador"/>
+    <HBox spacing="10.0">
+        <TextField fx:id="campoNombre" promptText="Ej. Sara"/>
+        <Button fx:id="botonNueva" text="Nueva partida" onAction="#clicNuevaPartida"/>
+    </HBox>
+
+    <!-- el recuadro del medio, aqui va todo lo de la palabra secreta -->
+    <VBox alignment="CENTER" spacing="10.0" style="-fx-border-color: lightgray; -fx-padding: 15;">
+        <Label text="Palabra secreta"/>
+
+        <!-- aqui van las casillas, la dejo vacia porque las creo desde java
+             segun cuantas letras tenga la palabra -->
+        <HBox fx:id="filaCasillas" alignment="CENTER" spacing="6.0"/>
+
+        <Label text="Pulsa una letra en el teclado"/>
+
+        <!-- estas dos las cambio desde java cada vez que se juega -->
+        <Label fx:id="etiquetaIntentos" text="Intentos restantes: -"/>
+        <Label fx:id="etiquetaMensaje" text="Escribe tu nombre y pulsa Nueva partida." wrapText="true"/>
+    </VBox>
+
+    <!-- abajo: el boton del historial y el cuadro donde se muestran las partidas -->
+    <Button fx:id="botonHistorial" text="Ver historial" onAction="#clicVerHistorial"/>
+    <TextArea fx:id="areaHistorial" editable="false" prefRowCount="5"/>
+
+</VBox>

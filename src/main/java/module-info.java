@@ -9,6 +9,5 @@ module hangman {
     exports hangman;
     exports hangman.model;
     exports hangman.controller;
-    exports hangman.persistence;
-    exports hangman.view;
+    exports hangman.provisional;
 }
